@@ -1,0 +1,1116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="ABC Events — Bespoke event planning, coordination, decoration, and execution for weddings, corporate gatherings, concerts, private parties, and exhibitions.">
+  <title>ABC Events</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Header & Sticky Navigation -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="#home" class="brand-logo" aria-label="ABC Events Home">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span class="brand-text">ABC <span>Events</span></span>
+      </a>
+
+      <nav class="primary-nav" aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li class="nav-item">
+            <a href="#home" class="nav-link">Home</a>
+          </li>
+
+          <li class="nav-item has-dropdown">
+            <a href="#about" class="nav-link" aria-haspopup="true" aria-expanded="false">
+              About
+              <svg class="chevron-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="6 9 12 15 18 9"></polyline>
+              </svg>
+            </a>
+            <ul class="dropdown-menu" aria-label="About Submenu">
+              <li><a href="#about" class="dropdown-link">Our Story</a></li>
+              <li><a href="#why-us" class="dropdown-link">Why Choose Us</a></li>
+              <li><a href="#process" class="dropdown-link">Planning Process</a></li>
+              <li><a href="#testimonials" class="dropdown-link">Testimonials</a></li>
+              <li><a href="#faq" class="dropdown-link">FAQs</a></li>
+            </ul>
+          </li>
+
+          <li class="nav-item has-dropdown">
+            <a href="#services" class="nav-link" aria-haspopup="true" aria-expanded="false">
+              Services
+              <svg class="chevron-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="6 9 12 15 18 9"></polyline>
+              </svg>
+            </a>
+            <ul class="dropdown-menu" aria-label="Services Submenu">
+              <li><a href="#services" class="dropdown-link">All Services</a></li>
+              <li><a href="#portfolio" class="dropdown-link">Portfolio &amp; Gallery</a></li>
+              <li><a href="#stats" class="dropdown-link">Our Impact</a></li>
+            </ul>
+          </li>
+
+          <li class="nav-item">
+            <a href="#contact" class="nav-link">Contact</a>
+          </li>
+        </ul>
+
+        <a href="#contact" class="btn btn-primary nav-cta">Plan Your Event</a>
+      </nav>
+
+      <button
+        type="button"
+        class="menu-toggle"
+        id="menu-toggle"
+        aria-label="Open navigation menu"
+        aria-expanded="false"
+        aria-controls="mobile-drawer"
+      >
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </button>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-drawer" id="mobile-drawer" hidden>
+      <nav class="mobile-nav" aria-label="Mobile Navigation">
+        <ul class="mobile-nav-list">
+          <li><a href="#home" class="mobile-nav-link">Home</a></li>
+          <li class="mobile-accordion">
+            <button type="button" class="mobile-accordion-trigger" aria-expanded="false">
+              <span>About</span>
+              <svg class="chevron-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="6 9 12 15 18 9"></polyline>
+              </svg>
+            </button>
+            <ul class="mobile-submenu" hidden>
+              <li><a href="#about" class="mobile-sublink">Our Story</a></li>
+              <li><a href="#why-us" class="mobile-sublink">Why Choose Us</a></li>
+              <li><a href="#process" class="mobile-sublink">Planning Process</a></li>
+              <li><a href="#testimonials" class="mobile-sublink">Testimonials</a></li>
+              <li><a href="#faq" class="mobile-sublink">FAQs</a></li>
+            </ul>
+          </li>
+          <li class="mobile-accordion">
+            <button type="button" class="mobile-accordion-trigger" aria-expanded="false">
+              <span>Services</span>
+              <svg class="chevron-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="6 9 12 15 18 9"></polyline>
+              </svg>
+            </button>
+            <ul class="mobile-submenu" hidden>
+              <li><a href="#services" class="mobile-sublink">What We Create</a></li>
+              <li><a href="#portfolio" class="mobile-sublink">Portfolio &amp; Gallery</a></li>
+              <li><a href="#stats" class="mobile-sublink">Our Impact</a></li>
+            </ul>
+          </li>
+          <li><a href="#contact" class="mobile-nav-link">Contact</a></li>
+        </ul>
+        <a href="#contact" class="btn btn-primary mobile-cta">Plan Your Event</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Section 1: Hero Banner -->
+    <section class="hero" id="home" aria-labelledby="hero-heading">
+      <div class="container hero-grid">
+        <div class="hero-inner reveal">
+          <p class="eyebrow eyebrow-light">ABC Events · Premier Event Architecture</p>
+          <h1 id="hero-heading" class="hero-title">Creating Moments. Designing Memories.</h1>
+          <p class="hero-subtitle">
+            From unforgettable celebrations to extraordinary corporate gatherings, ABC Events transforms your vision into beautifully executed experiences.
+          </p>
+          <div class="hero-actions">
+            <a href="#services" class="btn btn-secondary">Explore Our Services</a>
+            <a href="#contact" class="btn btn-outline-light">Plan Your Event</a>
+          </div>
+        </div>
+
+        <div class="hero-media reveal">
+          <div class="img-frame img-frame-16x9">
+            <img
+              src="assets/images/Luxury_event_ballroom_before_guests.png"
+              alt="Luxury indoor event setup featuring an illuminated stage, floral arches, ambient warm lighting, and elegantly arranged guest seating"
+              width="1376"
+              height="768"
+              fetchpriority="high"
+            >
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 2: Introduction -->
+    <section class="section about-section" id="about" aria-labelledby="about-heading">
+      <div class="container about-grid">
+        <div class="about-media reveal">
+          <div class="img-frame img-frame-4x3">
+            <img
+              src="assets/images/Styling_table_with_event_decor.png"
+              alt="ABC Events planners arranging bespoke table settings, floral centerpieces, and warm candlelight inside a refined venue"
+              width="1200"
+              height="896"
+              loading="lazy"
+            >
+          </div>
+        </div>
+
+        <div class="about-content reveal">
+          <p class="eyebrow">Who We Are</p>
+          <h2 id="about-heading" class="section-title">Every Event Deserves to Be Extraordinary.</h2>
+          <p class="lead-text">
+            ABC Events is a creative event planning and management agency dedicated to crafting memorable celebrations and seamlessly orchestrated corporate experiences.
+          </p>
+          <p class="body-text">
+            Whether you are hosting an intimate milestone dinner, an opulent multi-day wedding, or an international product launch, our planners unite artistic direction, thoughtful logistics, and calm execution so you can be fully present in every moment.
+          </p>
+          <div class="about-highlights">
+            <div class="highlight-item">
+              <span class="highlight-title">Tailored Storytelling</span>
+              <span class="highlight-desc">Custom spatial design &amp; cohesive visual styling</span>
+            </div>
+            <div class="highlight-item">
+              <span class="highlight-title">End-to-End Care</span>
+              <span class="highlight-desc">Single-point coordination from concept to curtain call</span>
+            </div>
+          </div>
+          <a href="#why-us" class="btn btn-primary">Learn More</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 3: Our Services -->
+    <section class="section services-section" id="services" aria-labelledby="services-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="eyebrow">Our Services</p>
+          <h2 id="services-heading" class="section-title">What We Create</h2>
+          <p class="section-intro">
+            Six signature disciplines engineered with artistic precision, curated vendor partnerships, and reliable on-site production.
+          </p>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card reveal">
+            <div class="service-media img-frame img-frame-16x9">
+              <img
+                src="assets/images/Luxury_wedding_reception_hall.png"
+                alt="Romantic wedding reception setup with champagne drapery, floral archways, and warm ambient chandeliers"
+                width="1376"
+                height="768"
+                loading="lazy"
+              >
+            </div>
+            <div class="service-body">
+              <h3 class="service-title">Wedding Planning</h3>
+              <p class="service-desc">Elegant wedding celebrations and complete wedding coordination.</p>
+              <a href="#contact" class="text-link service-inquiry-link" data-service="Wedding Planning">
+                Explore More
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="5" y1="12" x2="19" y2="12"></line>
+                  <polyline points="12 5 19 12 12 19"></polyline>
+                </svg>
+              </a>
+            </div>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-media img-frame img-frame-16x9">
+              <img
+                src="assets/images/Executive_conference_auditorium.png"
+                alt="Executive corporate conference hall featuring architectural stage lighting and clean modern seating"
+                width="1376"
+                height="768"
+                loading="lazy"
+              >
+            </div>
+            <div class="service-body">
+              <h3 class="service-title">Corporate Events</h3>
+              <p class="service-desc">Conferences, business meetings, product launches, and corporate gatherings.</p>
+              <a href="#contact" class="text-link service-inquiry-link" data-service="Corporate Events">
+                Explore More
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="5" y1="12" x2="19" y2="12"></line>
+                  <polyline points="12 5 19 12 12 19"></polyline>
+                </svg>
+              </a>
+            </div>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-media img-frame img-frame-16x9">
+              <img
+                src="assets/images/Birthday_dinner_setup.png"
+                alt="Custom styled birthday celebration table with designer florals, illuminated backdrop, and personalized decor"
+                width="1376"
+                height="768"
+                loading="lazy"
+              >
+            </div>
+            <div class="service-body">
+              <h3 class="service-title">Birthday Celebrations</h3>
+              <p class="service-desc">Creative birthday themes, decorations, and personalized celebrations.</p>
+              <a href="#contact" class="text-link service-inquiry-link" data-service="Birthday Celebrations">
+                Explore More
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="5" y1="12" x2="19" y2="12"></line>
+                  <polyline points="12 5 19 12 12 19"></polyline>
+                </svg>
+              </a>
+            </div>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-media img-frame img-frame-16x9">
+              <img
+                src="assets/images/Concert_stage_production_in_venu.png"
+                alt="Live concert stage production with dramatic spotlights, crisp acoustic rigging, and atmospheric haze"
+                width="1376"
+                height="768"
+                loading="lazy"
+              >
+            </div>
+            <div class="service-body">
+              <h3 class="service-title">Concerts &amp; Live Shows</h3>
+              <p class="service-desc">Stage production, entertainment arrangements, and live event management.</p>
+              <a href="#contact" class="text-link service-inquiry-link" data-service="Concerts & Live Shows">
+                Explore More
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="5" y1="12" x2="19" y2="12"></line>
+                  <polyline points="12 5 19 12 12 19"></polyline>
+                </svg>
+              </a>
+            </div>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-media img-frame img-frame-16x9">
+              <img
+                src="assets/images/Luxury_anniversary_evening_soiree.png"
+                alt="Intimate candlelit private anniversary soiree with velvet lounge seating and champagne service"
+                width="1376"
+                height="768"
+                loading="lazy"
+              >
+            </div>
+            <div class="service-body">
+              <h3 class="service-title">Private Parties</h3>
+              <p class="service-desc">Exclusive parties, anniversary celebrations, and special occasions.</p>
+              <a href="#contact" class="text-link service-inquiry-link" data-service="Private Parties">
+                Explore More
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="5" y1="12" x2="19" y2="12"></line>
+                  <polyline points="12 5 19 12 12 19"></polyline>
+                </svg>
+              </a>
+            </div>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-media img-frame img-frame-16x9">
+              <img
+                src="assets/images/Luxury_design_exhibition_trade.png"
+                alt="Architectural exhibition pavilion with modular display stalls, warm gallery lighting, and clean visitor walkways"
+                width="1376"
+                height="768"
+                loading="lazy"
+              >
+            </div>
+            <div class="service-body">
+              <h3 class="service-title">Exhibition &amp; Trade Shows</h3>
+              <p class="service-desc">Exhibition planning, stall arrangements, and professional event coordination.</p>
+              <a href="#contact" class="text-link service-inquiry-link" data-service="Exhibition & Trade Shows">
+                Explore More
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="5" y1="12" x2="19" y2="12"></line>
+                  <polyline points="12 5 19 12 12 19"></polyline>
+                </svg>
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 4: Why Choose ABC Events? -->
+    <section class="section why-section" id="why-us" aria-labelledby="why-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="eyebrow">Why Choose ABC Events?</p>
+          <h2 id="why-heading" class="section-title">Bringing Your Vision to Life</h2>
+          <p class="section-intro">
+            Every gathering balances inspiration with precision. Here is how ABC Events elevates every milestone.
+          </p>
+        </div>
+
+        <div class="pillars-grid">
+          <article class="pillar-card reveal">
+            <div class="pillar-icon" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 3l1.912 5.813a2 2 0 0 0 1.275 1.275L21 12l-5.813 1.912a2 2 0 0 0-1.275 1.275L12 21l-1.912-5.813a2 2 0 0 0-1.275-1.275L3 12l5.813-1.912a2 2 0 0 0 1.275-1.275L12 3z"></path>
+              </svg>
+            </div>
+            <h3 class="pillar-title">Creative Event Concepts</h3>
+            <p class="pillar-desc">
+              Original themes, custom mood boards, and bespoke decor narratives crafted specifically around your occasion.
+            </p>
+          </article>
+
+          <article class="pillar-card reveal">
+            <div class="pillar-icon" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="4" width="18" height="18" rx="2"></rect>
+                <line x1="16" y1="2" x2="16" y2="6"></line>
+                <line x1="8" y1="2" x2="8" y2="6"></line>
+                <line x1="3" y1="10" x2="21" y2="10"></line>
+                <path d="M9 16l2 2 4-4"></path>
+              </svg>
+            </div>
+            <h3 class="pillar-title">Professional Event Management</h3>
+            <p class="pillar-desc">
+              Structured timelines, transparent budgeting, and seasoned production directors overseeing every vendor milestone.
+            </p>
+          </article>
+
+          <article class="pillar-card reveal">
+            <div class="pillar-icon" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="9"></circle>
+                <circle cx="12" cy="12" r="3"></circle>
+                <line x1="12" y1="3" x2="12" y2="5"></line>
+                <line x1="12" y1="19" x2="12" y2="21"></line>
+                <line x1="3" y1="12" x2="5" y2="12"></line>
+                <line x1="19" y1="12" x2="21" y2="12"></line>
+              </svg>
+            </div>
+            <h3 class="pillar-title">Attention to Every Detail</h3>
+            <p class="pillar-desc">
+              From lighting color temperatures and acoustic checks to guest seating flow, nothing is left to chance.
+            </p>
+          </article>
+
+          <article class="pillar-card reveal">
+            <div class="pillar-icon" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+              </svg>
+            </div>
+            <h3 class="pillar-title">Seamless Event Execution</h3>
+            <p class="pillar-desc">
+              Calm, attentive on-site coordination that handles cues behind the scenes so hosts and guests enjoy effortlessly.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 5: Our Portfolio & Gallery -->
+    <section class="section portfolio-section" id="portfolio" aria-labelledby="portfolio-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="eyebrow">Our Portfolio &amp; Gallery</p>
+          <h2 id="portfolio-heading" class="section-title">Moments We've Created</h2>
+          <p class="section-intro">
+            Explore curated showcase concepts across weddings, corporate summits, private milestones, live shows, and trade exhibitions.
+          </p>
+        </div>
+
+        <div class="portfolio-filters reveal" role="group" aria-label="Filter portfolio by event category">
+          <button type="button" class="filter-btn is-active" data-filter="all" aria-pressed="true">All</button>
+          <button type="button" class="filter-btn" data-filter="wedding" aria-pressed="false">Weddings</button>
+          <button type="button" class="filter-btn" data-filter="corporate" aria-pressed="false">Corporate</button>
+          <button type="button" class="filter-btn" data-filter="birthday" aria-pressed="false">Birthdays</button>
+          <button type="button" class="filter-btn" data-filter="concert" aria-pressed="false">Concerts</button>
+          <button type="button" class="filter-btn" data-filter="private" aria-pressed="false">Private Parties</button>
+          <button type="button" class="filter-btn" data-filter="exhibition" aria-pressed="false">Exhibitions</button>
+        </div>
+
+        <div class="portfolio-grid" id="portfolio-grid">
+          <figure class="portfolio-item reveal" data-category="wedding">
+            <button
+              type="button"
+              class="portfolio-trigger"
+              data-src="assets/images/Wedding_mandap_and_reception.png"
+              data-title="Royal Ivory &amp; Rose Wedding Reception"
+              data-category="Wedding Celebration"
+              aria-label="Preview Royal Ivory &amp; Rose Wedding Reception in lightbox"
+            >
+              <div class="img-frame img-frame-4x3">
+                <img
+                  src="assets/images/Wedding_mandap_and_reception.png"
+                  alt="Elegant wedding reception hall with soft ivory drapery, rose floral installations, and warm golden chandeliers"
+                  width="1200"
+                  height="896"
+                  loading="lazy"
+                >
+              </div>
+              <figcaption class="portfolio-caption">
+                <span class="portfolio-cat">Wedding Celebration</span>
+                <span class="portfolio-name">Royal Ivory &amp; Rose Reception</span>
+              </figcaption>
+            </button>
+          </figure>
+
+          <figure class="portfolio-item reveal" data-category="corporate">
+            <button
+              type="button"
+              class="portfolio-trigger"
+              data-src="assets/images/Leadership_summit_keynote_stage.png"
+              data-title="Annual Executive Leadership Summit"
+              data-category="Corporate Conference"
+              aria-label="Preview Annual Executive Leadership Summit in lightbox"
+            >
+              <div class="img-frame img-frame-4x3">
+                <img
+                  src="assets/images/Leadership_summit_keynote_stage.png"
+                  alt="Corporate conference auditorium with wide panoramic stage backdrop, precision lighting, and tiered executive seating"
+                  width="1200"
+                  height="896"
+                  loading="lazy"
+                >
+              </div>
+              <figcaption class="portfolio-caption">
+                <span class="portfolio-cat">Corporate Conference</span>
+                <span class="portfolio-name">Annual Leadership Summit</span>
+              </figcaption>
+            </button>
+          </figure>
+
+          <figure class="portfolio-item reveal" data-category="birthday">
+            <button
+              type="button"
+              class="portfolio-trigger"
+              data-src="assets/images/Garden_pavilion_birthday_celebrations.png"
+              data-title="Champagne Garden Milestone Birthday"
+              data-category="Birthday Party"
+              aria-label="Preview Champagne Garden Milestone Birthday in lightbox"
+            >
+              <div class="img-frame img-frame-4x3">
+                <img
+                  src="assets/images/Garden_pavilion_birthday_celebrations.png"
+                  alt="Bespoke birthday party celebration featuring champagne balloon sculptures, floral tablescape, and warm string lighting"
+                  width="1200"
+                  height="896"
+                  loading="lazy"
+                >
+              </div>
+              <figcaption class="portfolio-caption">
+                <span class="portfolio-cat">Birthday Party</span>
+                <span class="portfolio-name">Champagne Garden Milestone</span>
+              </figcaption>
+            </button>
+          </figure>
+
+          <figure class="portfolio-item reveal" data-category="concert">
+            <button
+              type="button"
+              class="portfolio-trigger"
+              data-src="assets/images/Orchestra_performing_on_concert.png"
+              data-title="Symphony Live Gala &amp; Stage Production"
+              data-category="Stage &amp; Concert"
+              aria-label="Preview Symphony Live Gala &amp; Stage Production in lightbox"
+            >
+              <div class="img-frame img-frame-4x3">
+                <img
+                  src="assets/images/Orchestra_performing_on_concert.png"
+                  alt="Concert and live show stage featuring dynamic rose-gold beam lighting, LED backdrop, and full audience arrangement"
+                  width="1200"
+                  height="896"
+                  loading="lazy"
+                >
+              </div>
+              <figcaption class="portfolio-caption">
+                <span class="portfolio-cat">Stage &amp; Concert</span>
+                <span class="portfolio-name">Symphony Live Gala</span>
+              </figcaption>
+            </button>
+          </figure>
+
+          <figure class="portfolio-item reveal" data-category="private">
+            <button
+              type="button"
+              class="portfolio-trigger"
+              data-src="assets/images/Private_dinner_in_heritage_court.png"
+              data-title="Evening Anniversary Candlelit Soiree"
+              data-category="Private Celebration"
+              aria-label="Preview Evening Anniversary Candlelit Soiree in lightbox"
+            >
+              <div class="img-frame img-frame-4x3">
+                <img
+                  src="assets/images/Private_dinner_in_heritage_court.png"
+                  alt="Exclusive private celebration terrace arranged with plush lounge furniture, tapered candles, and burgundy floral accents"
+                  width="1200"
+                  height="896"
+                  loading="lazy"
+                >
+              </div>
+              <figcaption class="portfolio-caption">
+                <span class="portfolio-cat">Private Celebration</span>
+                <span class="portfolio-name">Evening Anniversary Soiree</span>
+              </figcaption>
+            </button>
+          </figure>
+
+          <figure class="portfolio-item reveal" data-category="exhibition">
+            <button
+              type="button"
+              class="portfolio-trigger"
+              data-src="assets/images/Trade_expo_gallery_pavilion_display.png"
+              data-title="Luxury Design Showcase Trade Expo"
+              data-category="Exhibition Arrangement"
+              aria-label="Preview Luxury Design Showcase Trade Expo in lightbox"
+            >
+              <div class="img-frame img-frame-4x3">
+                <img
+                  src="assets/images/Trade_expo_gallery_pavilion_display.png"
+                  alt="Custom-built exhibition pavilion with clean architectural booths, gallery lighting, and structured visitor pathways"
+                  width="1200"
+                  height="896"
+                  loading="lazy"
+                >
+              </div>
+              <figcaption class="portfolio-caption">
+                <span class="portfolio-cat">Exhibition Arrangement</span>
+                <span class="portfolio-name">Luxury Design Showcase Expo</span>
+              </figcaption>
+            </button>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 6: Our Event Planning Process -->
+    <section class="section process-section" id="process" aria-labelledby="process-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="eyebrow">Our Event Planning Process</p>
+          <h2 id="process-heading" class="section-title">From Your Vision to Reality</h2>
+          <p class="section-intro">
+            A calm, transparent four-stage workflow that turns ambitious ideas into effortless celebration days.
+          </p>
+        </div>
+
+        <ol class="process-timeline">
+          <li class="process-step reveal">
+            <div class="step-badge" aria-hidden="true">01</div>
+            <div class="step-card">
+              <h3 class="step-title">Initial Consultation</h3>
+              <p class="step-desc">
+                We listen to your goals, guest experience priorities, aesthetic preferences, and budget framework.
+              </p>
+            </div>
+          </li>
+
+          <li class="process-step reveal">
+            <div class="step-badge" aria-hidden="true">02</div>
+            <div class="step-card">
+              <h3 class="step-title">Creative Planning</h3>
+              <p class="step-desc">
+                Our designers craft mood boards, floor plans, decor palettes, and tailored entertainment concepts.
+              </p>
+            </div>
+          </li>
+
+          <li class="process-step reveal">
+            <div class="step-badge" aria-hidden="true">03</div>
+            <div class="step-card">
+              <h3 class="step-title">Event Coordination</h3>
+              <p class="step-desc">
+                We align venues, production crews, caterers, and technical schedules into one synchronized run sheet.
+              </p>
+            </div>
+          </li>
+
+          <li class="process-step reveal">
+            <div class="step-badge" aria-hidden="true">04</div>
+            <div class="step-card">
+              <h3 class="step-title">Perfect Execution</h3>
+              <p class="step-desc">
+                Our on-site leads orchestrate staging, timing cues, and hospitality so every moment unfolds seamlessly.
+              </p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Section 7: Statistics Section -->
+    <section class="section stats-section" id="stats" aria-labelledby="stats-heading">
+      <div class="container">
+        <h2 id="stats-heading" class="visually-hidden">ABC Events Demonstration Highlights</h2>
+        <div class="stats-grid">
+          <div class="stat-card reveal">
+            <p class="stat-value">
+              <span class="counter" data-target="150" data-suffix="+">150+</span>
+            </p>
+            <p class="stat-label">Events Managed</p>
+          </div>
+          <div class="stat-card reveal">
+            <p class="stat-value">
+              <span class="counter" data-target="50" data-suffix="+">50+</span>
+            </p>
+            <p class="stat-label">Corporate Gatherings</p>
+          </div>
+          <div class="stat-card reveal">
+            <p class="stat-value">
+              <span class="counter" data-target="80" data-suffix="+">80+</span>
+            </p>
+            <p class="stat-label">Celebrations</p>
+          </div>
+          <div class="stat-card reveal">
+            <p class="stat-value">
+              <span class="counter" data-target="100" data-suffix="%">100%</span>
+            </p>
+            <p class="stat-label">Creative Commitment</p>
+          </div>
+        </div>
+        <p class="stats-demo-note">* Figures shown above are fictional demonstration statistics for portfolio presentation.</p>
+      </div>
+    </section>
+
+    <!-- Section 8: Testimonials -->
+    <section class="section testimonials-section" id="testimonials" aria-labelledby="testimonials-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="eyebrow">Client Perspectives</p>
+          <h2 id="testimonials-heading" class="section-title">Words That Inspire Us</h2>
+          <p class="section-intro">
+            Sample client reflections illustrating the care and composure ABC Events brings to every occasion.
+          </p>
+        </div>
+
+        <div class="testimonials-grid">
+          <article class="testimonial-card reveal">
+            <span class="quote-mark" aria-hidden="true">&ldquo;</span>
+            <blockquote class="testimonial-quote">
+              ABC Events turned our vision into an unforgettable evening. Every floral arrangement, lighting transition, and guest cue flowed with remarkable grace.
+            </blockquote>
+            <footer class="testimonial-author">
+              <p class="author-name">Aarav &amp; Meera</p>
+              <p class="author-role">Wedding Celebration · Fictional Demo Review</p>
+            </footer>
+          </article>
+
+          <article class="testimonial-card reveal">
+            <span class="quote-mark" aria-hidden="true">&ldquo;</span>
+            <blockquote class="testimonial-quote">
+              From stage architecture to executive registration, their coordination kept our two-day summit running ahead of schedule with effortless polish.
+            </blockquote>
+            <footer class="testimonial-author">
+              <p class="author-name">Vikram Rao</p>
+              <p class="author-role">Corporate Summit · Fictional Demo Review</p>
+            </footer>
+          </article>
+
+          <article class="testimonial-card reveal">
+            <span class="quote-mark" aria-hidden="true">&ldquo;</span>
+            <blockquote class="testimonial-quote">
+              Their creative team listened closely to every detail and delivered an atmosphere our family and guests are still talking about months later.
+            </blockquote>
+            <footer class="testimonial-author">
+              <p class="author-name">Ananya Kapoor</p>
+              <p class="author-role">Private Milestone Gala · Fictional Demo Review</p>
+            </footer>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 9: FAQ Section -->
+    <section class="section faq-section" id="faq" aria-labelledby="faq-heading">
+      <div class="container faq-layout">
+        <div class="faq-intro reveal">
+          <p class="eyebrow">Frequently Asked Questions</p>
+          <h2 id="faq-heading" class="section-title">Planning Questions, Answered Clearly.</h2>
+          <p class="body-text">
+            Everything you need to know before beginning your consultation with ABC Events. Still have specific questions? Reach out using our inquiry form below.
+          </p>
+          <a href="#contact" class="btn btn-outline-dark">Ask a Question</a>
+        </div>
+
+        <div class="faq-list reveal" id="faq-accordion">
+          <div class="faq-item">
+            <h3 class="faq-question-heading">
+              <button type="button" class="faq-trigger" aria-expanded="true" aria-controls="faq-panel-1" id="faq-btn-1">
+                <span>What types of events do you manage?</span>
+                <span class="faq-icon" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div class="faq-panel" id="faq-panel-1" role="region" aria-labelledby="faq-btn-1">
+              <p>
+                ABC Events plans and produces weddings, corporate conferences, product launches, milestone birthday celebrations, concerts and live shows, private anniversary parties, and trade exhibitions.
+              </p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <h3 class="faq-question-heading">
+              <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-2" id="faq-btn-2">
+                <span>Do you provide complete event planning services?</span>
+                <span class="faq-icon" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div class="faq-panel" id="faq-panel-2" role="region" aria-labelledby="faq-btn-2" hidden>
+              <p>
+                Yes. We offer full-service planning covering concept design, venue scouting, decor styling, vendor curation, technical stage production, scheduling, and on-site execution from start to finish.
+              </p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <h3 class="faq-question-heading">
+              <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-3" id="faq-btn-3">
+                <span>Can events be customized according to our requirements?</span>
+                <span class="faq-icon" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div class="faq-panel" id="faq-panel-3" role="region" aria-labelledby="faq-btn-3" hidden>
+              <p>
+                Every ABC Events experience is bespoke. Themes, color palettes, floral direction, seating layouts, entertainment programming, and hospitality details are tailored to your preferences and budget.
+              </p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <h3 class="faq-question-heading">
+              <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-4" id="faq-btn-4">
+                <span>Do you manage corporate events?</span>
+                <span class="faq-icon" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div class="faq-panel" id="faq-panel-4" role="region" aria-labelledby="faq-btn-4" hidden>
+              <p>
+                Yes. Our dedicated corporate production team manages leadership conferences, executive offsites, product launches, brand activations, gala dinners, and multi-booth trade exhibitions.
+              </p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <h3 class="faq-question-heading">
+              <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-5" id="faq-btn-5">
+                <span>How can we request an event quotation?</span>
+                <span class="faq-icon" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div class="faq-panel" id="faq-panel-5" role="region" aria-labelledby="faq-btn-5" hidden>
+              <p>
+                Simply complete the contact inquiry form below with your event type, preferred date, and brief vision. In a live deployment, our planning team responds with a tailored consultation schedule and estimate.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 10: Final CTA -->
+    <section class="final-cta" id="final-cta" aria-labelledby="final-cta-heading">
+      <div class="container final-cta-grid">
+        <div class="final-cta-content reveal">
+          <p class="eyebrow eyebrow-light">Begin Your Celebration</p>
+          <h2 id="final-cta-heading" class="final-cta-title">Let's Make Your Next Event Unforgettable.</h2>
+          <p class="final-cta-text">
+            Have an event in mind? Let's bring your ideas to life with creativity, planning, and flawless execution.
+          </p>
+          <a href="#contact" class="btn btn-secondary">Plan Your Event</a>
+        </div>
+
+        <div class="final-cta-media reveal">
+          <div class="img-frame img-frame-16x9">
+            <img
+              src="assets/images/Luxurious_candlelit_ballroom_ready_.png"
+              alt="Warm champagne-lit celebration ballroom ready for guests with floral centerpieces and candlelit ambience"
+              width="1376"
+              height="768"
+              loading="lazy"
+            >
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 11: Contact Section -->
+    <section class="section contact-section" id="contact" aria-labelledby="contact-heading">
+      <div class="container contact-grid">
+        <div class="contact-info reveal">
+          <p class="eyebrow">Get In Touch</p>
+          <h2 id="contact-heading" class="section-title">Start Planning With ABC Events</h2>
+          <p class="body-text">
+            Share your upcoming celebration or corporate gathering details. Our fictional demo studio details are listed below for portfolio presentation.
+          </p>
+
+          <ul class="contact-details">
+            <li class="contact-detail-item">
+              <span class="detail-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                </svg>
+              </span>
+              <div>
+                <span class="detail-label">Demo Phone</span>
+                <a href="tel:+919999900000" class="detail-value">+91 99999 00000</a>
+              </div>
+            </li>
+
+            <li class="contact-detail-item">
+              <span class="detail-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+                  <path d="M22 6l-10 7L2 6"></path>
+                </svg>
+              </span>
+              <div>
+                <span class="detail-label">Demo Email</span>
+                <a href="mailto:hello@abcevents.example" class="detail-value">hello@abcevents.example</a>
+              </div>
+            </li>
+
+            <li class="contact-detail-item">
+              <span class="detail-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                  <circle cx="12" cy="10" r="3"></circle>
+                </svg>
+              </span>
+              <div>
+                <span class="detail-label">Demo Studio Address</span>
+                <span class="detail-value">Plot 00, Demo Business Avenue, Hyderabad, India.</span>
+              </div>
+            </li>
+          </ul>
+
+          <div class="demo-disclaimer" role="note">
+            <strong>Portfolio Demo Notice:</strong> ABC Events is a fictional agency website created for showcase purposes. Contact details are placeholders and form submissions do not connect to a live backend.
+          </div>
+        </div>
+
+        <div class="contact-form-card reveal">
+          <form id="event-inquiry-form" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="full-name" class="form-label">Name <span aria-hidden="true">*</span></label>
+                <input
+                  type="text"
+                  id="full-name"
+                  name="name"
+                  class="form-control"
+                  placeholder="Your full name"
+                  autocomplete="name"
+                  required
+                >
+                <span class="field-error" id="error-name" role="alert"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="email" class="form-label">Email Address <span aria-hidden="true">*</span></label>
+                <input
+                  type="email"
+                  id="email"
+                  name="email"
+                  class="form-control"
+                  placeholder="name@example.com"
+                  autocomplete="email"
+                  required
+                >
+                <span class="field-error" id="error-email" role="alert"></span>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="phone" class="form-label">Phone Number <span aria-hidden="true">*</span></label>
+                <input
+                  type="tel"
+                  id="phone"
+                  name="phone"
+                  class="form-control"
+                  placeholder="+91 99999 00000"
+                  autocomplete="tel"
+                  required
+                >
+                <span class="field-error" id="error-phone" role="alert"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="event-type" class="form-label">Event Type <span aria-hidden="true">*</span></label>
+                <select id="event-type" name="eventType" class="form-control" required>
+                  <option value="">Select an event type</option>
+                  <option value="Wedding Planning">Wedding Planning</option>
+                  <option value="Corporate Events">Corporate Events</option>
+                  <option value="Birthday Celebrations">Birthday Celebrations</option>
+                  <option value="Concerts & Live Shows">Concerts &amp; Live Shows</option>
+                  <option value="Private Parties">Private Parties</option>
+                  <option value="Exhibition & Trade Shows">Exhibition &amp; Trade Shows</option>
+                </select>
+                <span class="field-error" id="error-event-type" role="alert"></span>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="event-date" class="form-label">Preferred Event Date <span aria-hidden="true">*</span></label>
+              <input
+                type="date"
+                id="event-date"
+                name="eventDate"
+                class="form-control"
+                required
+              >
+              <span class="field-error" id="error-event-date" role="alert"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="message" class="form-label">Message <span aria-hidden="true">*</span></label>
+              <textarea
+                id="message"
+                name="message"
+                rows="4"
+                class="form-control"
+                placeholder="Tell us about your event vision, estimated guest count, and preferred style..."
+                required
+              ></textarea>
+              <span class="field-error" id="error-message" role="alert"></span>
+            </div>
+
+            <p class="form-demo-hint">
+              Demonstration only: This form performs client-side validation and does not submit data to a real server.
+            </p>
+
+            <button type="submit" class="btn btn-primary btn-full">Submit Inquiry</button>
+
+            <div class="form-status" id="form-status" role="status" aria-live="polite" hidden></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Section 12: Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#home" class="brand-logo brand-logo-light" aria-label="ABC Events Home">
+            <span class="brand-mark" aria-hidden="true"></span>
+            <span class="brand-text">ABC <span>Events</span></span>
+          </a>
+          <p class="footer-desc">
+            ABC Events crafts sophisticated weddings, corporate gatherings, live productions, and private celebrations with creativity, elegance, and disciplined execution.
+          </p>
+          <div class="social-links" aria-label="Social Media Placeholder Links">
+            <a href="#contact" class="social-link" aria-label="ABC Events Instagram Demo Link" title="Instagram (Demo)">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="2" y="2" width="20" height="20" rx="5"></rect>
+                <circle cx="12" cy="12" r="4"></circle>
+                <circle cx="17.5" cy="6.5" r="1"></circle>
+              </svg>
+            </a>
+            <a href="#contact" class="social-link" aria-label="ABC Events LinkedIn Demo Link" title="LinkedIn (Demo)">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                <rect x="2" y="9" width="4" height="12"></rect>
+                <circle cx="4" cy="4" r="2"></circle>
+              </svg>
+            </a>
+            <a href="#contact" class="social-link" aria-label="ABC Events Facebook Demo Link" title="Facebook (Demo)">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h3 class="footer-heading">Quick Links</h3>
+          <ul class="footer-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#portfolio">Portfolio &amp; Gallery</a></li>
+            <li><a href="#testimonials">Testimonials</a></li>
+            <li><a href="#faq">FAQs</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3 class="footer-heading">Our Services</h3>
+          <ul class="footer-links">
+            <li><a href="#services">Wedding Planning</a></li>
+            <li><a href="#services">Corporate Events</a></li>
+            <li><a href="#services">Birthday Celebrations</a></li>
+            <li><a href="#services">Concerts &amp; Live Shows</a></li>
+            <li><a href="#services">Private Parties</a></li>
+            <li><a href="#services">Exhibition &amp; Trade Shows</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3 class="footer-heading">Demo Contact</h3>
+          <ul class="footer-contact-list">
+            <li><a href="tel:+919999900000">+91 99999 00000</a></li>
+            <li><a href="mailto:hello@abcevents.example">hello@abcevents.example</a></li>
+            <li>Plot 00, Demo Business Avenue,<br>Hyderabad, India.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 ABC Events. All Rights Reserved.</p>
+        <p class="footer-demo-tag">Fictional Demo Website · Portfolio &amp; Presentation Showcase</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Portfolio Lightbox Modal -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-labelledby="lightbox-title" hidden>
+    <div class="lightbox-backdrop" data-lightbox-close></div>
+    <div class="lightbox-dialog">
+      <button type="button" class="lightbox-close" id="lightbox-close" aria-label="Close gallery preview">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+
+      <div class="lightbox-stage">
+        <button type="button" class="lightbox-nav lightbox-prev" id="lightbox-prev" aria-label="Previous image">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <polyline points="15 18 9 12 15 6"></polyline>
+          </svg>
+        </button>
+
+        <div class="lightbox-image-wrap">
+          <img src="" alt="" id="lightbox-img">
+        </div>
+
+        <button type="button" class="lightbox-nav lightbox-next" id="lightbox-next" aria-label="Next image">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <polyline points="9 18 15 12 9 6"></polyline>
+          </svg>
+        </button>
+      </div>
+
+      <div class="lightbox-meta">
+        <span class="lightbox-category" id="lightbox-category"></span>
+        <h3 class="lightbox-title" id="lightbox-title"></h3>
+      </div>
+    </div>
+  </div>
+
+  <!-- Back-to-Top Button -->
+  <button type="button" class="back-to-top" id="back-to-top" aria-label="Back to top" hidden>
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <polyline points="18 15 12 9 6 15"></polyline>
+    </svg>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
